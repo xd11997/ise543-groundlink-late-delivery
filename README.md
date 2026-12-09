@@ -1,4 +1,4 @@
-# GroundLink late-delivery prediction
+# Logistics Late-Delivery Prediction & MLOps
 
 ISE 543 final project, Fall 2026, Group 7.
 
